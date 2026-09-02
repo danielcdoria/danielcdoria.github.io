@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Daniel Doria | Desenvolvedor Java</title>
+  <title>Daniel Doria — Desenvolvedor Java Backend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <nav>
-    <div class="logo">Daniel<span>.</span></div>
+    <a href="#top" class="logo">Daniel.</a>
     <ul>
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#comunicacao">Comunicação</a></li>
-      <li><a href="#mentalidade">Mentalidade</a></li>
       <li><a href="#projetos">Projetos</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
@@ -22,188 +23,209 @@
     <button class="menu-toggle" aria-label="Menu">&#9776;</button>
   </nav>
 
-  <section class="hero">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="badge-dot"></span> Disponível para freelance e estágio
-      </div>
-      <h1>Daniel <span>Doria</span></h1>
-      <p class="hero-sub">Desenvolvedor Java | 17 anos | Rio de Janeiro </p>
-      <p class="hero-desc">Construindo sistemas robustos com Java, Spring Boot e PostgreSQL.<br>Sempre aprendendo, sempre evoluindo.</p>
+  <section id="top" class="hero">
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="foto.jpg" alt="Retrato de Daniel Doria em preto e branco" />
+    </div>
+    <div class="hero-text">
+      <span class="hero-label">Portfólio — 2026</span>
+      <h1>Daniel<br>Doria</h1>
+      <p class="hero-sub">Desenvolvedor Java Backend · 17 anos · Rio de Janeiro</p>
       <div class="hero-btns">
-        <a href="#contato" class="btn btn-primary">Entrar em contato →</a>
-        <a href="#projetos" class="btn btn-secondary">Ver projetos</a>
+        <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+        <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
       </div>
     </div>
-    <div class="scroll-indicator">&#8595;</div>
   </section>
 
   <section id="sobre">
-    <div class="section-label">SOBRE MIM</div>
-    <h2>Quem sou eu</h2>
-    <div class="sobre-grid">
-      <div class="sobre-text">
-        <p>Sou um desenvolvedor de <strong>17 anos</strong> apaixonado por tecnologia, morando no <strong>Rio de Janeiro</strong>. Tenho sede constante por aprender e evoluir, transformando desafios em código bem escrito e soluções que fazem sentido.</p>
-        <p>Atualmente estou disponível para oportunidades de <strong>freelance e estágio</strong>, pronto para contribuir com projetos reais e crescer junto com uma equipe.</p>
-      </div>
-      <div class="stats-grid">
-        <div class="stat-card">
-          <span class="stat-num">17</span>
-          <span class="stat-label">Anos</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-num">RJ</span>
-          <span class="stat-label">Localização</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-num">Java</span>
-          <span class="stat-label">Especialidade</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-num">+3</span>
-          <span class="stat-label">Projetos</span>
+    <div class="section-inner">
+      <div class="section-label">Sobre Mim</div>
+      <h2>Sobre</h2>
+      <div class="sobre-grid">
+        <p class="sobre-text">Sou um desenvolvedor apaixonado por tecnologia, morando no Rio de Janeiro. Construo sistemas robustos com Java, Spring Boot e PostgreSQL. Disponível para freelance e estágio.</p>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-num">17</span>
+            <span class="stat-label">anos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">RJ</span>
+            <span class="stat-label">Rio de Janeiro</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">Java</span>
+            <span class="stat-label">backend</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">+3</span>
+            <span class="stat-label">projetos</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <section id="habilidades">
-    <div class="section-label">HABILIDADES</div>
-    <h2>Tecnologias que domino</h2>
-    <div class="skills-wrapper">
-      <div class="skills-group">
-        <h3 class="skills-group-title">Domínio sólido</h3>
-        <div class="skills-list">
-          <span class="skill-tag solid">Java</span>
-          <span class="skill-tag solid">Spring Boot</span>
-          <span class="skill-tag solid">PostgreSQL</span>
-          <span class="skill-tag solid">SQL</span>
+    <div class="section-inner">
+      <div class="section-label">Habilidades</div>
+      <h2>Habilidades</h2>
+      <div class="skills-wrapper">
+        <div class="skills-group">
+          <h3 class="skills-group-title">Domínio Sólido</h3>
+          <div class="skills-list">
+            <span class="skill-tag solid">Java</span>
+            <span class="skill-tag solid">Spring Boot</span>
+            <span class="skill-tag solid">PostgreSQL</span>
+            <span class="skill-tag solid">JWT</span>
+            <span class="skill-tag solid">Spring Security</span>
+          </div>
         </div>
-      </div>
-      <div class="skills-group">
-        <h3 class="skills-group-title">Conhecimento geral</h3>
-        <div class="skills-list">
-          <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">Node.js</span>
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">React</span>
-          <span class="skill-tag">HTML</span>
-          <span class="skill-tag">CSS</span>
+        <div class="skills-group">
+          <h3 class="skills-group-title">Conhecimento Geral</h3>
+          <div class="skills-list">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="comunicacao">
-    <div class="section-label">IDIOMAS</div>
-    <h2>Comunicação</h2>
-    <div class="idiomas-grid">
-      <div class="idioma-card">
-        <div class="idioma-header">
-          <span class="idioma-flag">🇧🇷</span>
-          <h3>Português</h3>
-        </div>
-        <span class="idioma-nivel">Nativo</span>
-        <p>Fluente em leitura, escrita e conversação.</p>
-      </div>
-      <div class="idioma-card">
-        <div class="idioma-header">
-          <span class="idioma-flag">🇺🇸</span>
-          <h3>Inglês</h3>
-        </div>
-        <span class="idioma-nivel">Intermediário avançado</span>
-        <p>Consigo ler documentações, escrever e me comunicar com fluidez em contextos técnicos.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="mentalidade">
-    <div class="section-label">MINHA MENTALIDADE</div>
-    <h2>Como penso e trabalho</h2>
-    <div class="mentalidade-grid">
-      <div class="mentalidade-card">
-        <span class="mentalidade-icon">⚡</span>
-        <h3>Adaptabilidade</h3>
-        <p>Mudo e me ajusto conforme as demandas do projeto e do time.</p>
-      </div>
-      <div class="mentalidade-card">
-        <span class="mentalidade-icon">📚</span>
-        <h3>Aprendizado contínuo</h3>
-        <p>Todos os dias são uma oportunidade de aprender algo novo.</p>
-      </div>
-      <div class="mentalidade-card">
-        <span class="mentalidade-icon">🔍</span>
-        <h3>Abertura a novas techs</h3>
-        <p>Curioso por novas ferramentas e formas de resolver problemas.</p>
-      </div>
-      <div class="mentalidade-card">
-        <span class="mentalidade-icon">🚀</span>
-        <h3>Mentalidade de crescimento</h3>
-        <p>Acredito que habilidades se desenvolvem com esforço e prática.</p>
       </div>
     </div>
   </section>
 
   <section id="projetos">
-    <div class="section-label">PROJETOS EM DESTAQUE</div>
-    <h2>O que já construí</h2>
-    <div class="projetos-grid">
-      <div class="card">
-        <h3>Music System</h3>
-        <p>Sistema musical completo desenvolvido em Java com Spring Boot e PostgreSQL.</p>
-        <div class="card-tags">
-          <span class="card-tag">Java</span>
-          <span class="card-tag">Spring Boot</span>
-          <span class="card-tag">PostgreSQL</span>
-        </div>
-        <a class="card-link" href="https://github.com/danielcdoria/musicSystem" target="_blank">Ver no GitHub →</a>
+    <div class="section-inner">
+      <div class="section-label">Projetos em Destaque</div>
+      <h2>Projetos</h2>
+      <div class="projetos-list">
+        <article class="projeto-card">
+          <span class="projeto-num">01</span>
+          <div class="projeto-body">
+            <h3>Music System</h3>
+            <p>Sistema musical em Java com arquitetura em camadas e persistência relacional.</p>
+            <div class="card-tags">
+              <span class="card-tag">Java</span>
+              <span class="card-tag">Spring Boot</span>
+              <span class="card-tag">PostgreSQL</span>
+            </div>
+            <a class="card-link" href="https://github.com/danielcdoria/musicSystem" target="_blank">Ver no GitHub →</a>
+          </div>
+        </article>
+        <article class="projeto-card">
+          <span class="projeto-num">02</span>
+          <div class="projeto-body">
+            <h3>Task Manager</h3>
+            <p>API RESTful para gerenciamento de projetos e tarefas com CRUD completo.</p>
+            <div class="card-tags">
+              <span class="card-tag">Java</span>
+              <span class="card-tag">Spring Boot</span>
+              <span class="card-tag">REST API</span>
+            </div>
+            <a class="card-link" href="https://github.com/danielcdoria/taskManagerAPI" target="_blank">Ver no GitHub →</a>
+          </div>
+        </article>
+        <article class="projeto-card">
+          <span class="projeto-num">03</span>
+          <div class="projeto-body">
+            <h3>Finance API</h3>
+            <p>API RESTful para finanças pessoais com autenticação JWT e autorização por perfil.</p>
+            <div class="card-tags">
+              <span class="card-tag">Java</span>
+              <span class="card-tag">Spring Security</span>
+              <span class="card-tag">JWT</span>
+            </div>
+            <a class="card-link" href="https://github.com/danielcdoria/financeAPI" target="_blank">Ver no GitHub →</a>
+          </div>
+        </article>
       </div>
-      <div class="card">
-        <h3>Task Manager</h3>
-        <p>API RESTful para gerenciamento de projetos e tarefas, desenvolvida com Java e Spring Boot.</p>
-        <div class="card-tags">
-          <span class="card-tag">Java</span>
-          <span class="card-tag">Spring Boot</span>
-          <span class="card-tag">PostgreSQL</span>
+    </div>
+  </section>
+
+  <section id="mentalidade">
+    <div class="section-inner">
+      <div class="section-label">Minha Mentalidade</div>
+      <h2>Mentalidade</h2>
+      <div class="mentalidade-grid">
+        <div class="mentalidade-card">
+          <h3>Adaptabilidade</h3>
+          <p>Cada projeto é um contexto novo — e eu me adapto rápido.</p>
         </div>
-        <a class="card-link" href="https://github.com/danielcdoria/taskManagerAPI" target="_blank">Ver no GitHub →</a>
+        <div class="mentalidade-card">
+          <h3>Aprendizado contínuo</h3>
+          <p>Estudo todos os dias. Documentação, código aberto, prática.</p>
+        </div>
+        <div class="mentalidade-card">
+          <h3>Abertura a novas techs</h3>
+          <p>Java é minha base, não meu limite. Novo stack? Bora.</p>
+        </div>
+        <div class="mentalidade-card">
+          <h3>Mentalidade de crescimento</h3>
+          <p>Feedback é combustível. Erro é etapa do processo.</p>
+        </div>
       </div>
-      <div class="card">
-        <h3>Finance API</h3>
-        <p>API RESTful para controle de finanças pessoais com autenticação JWT. Cada usuário gerencia suas próprias transações de forma segura.</p>
-        <div class="card-tags">
-          <span class="card-tag">Java</span>
-          <span class="card-tag">Spring Boot</span>
-          <span class="card-tag">Spring Security</span>
-          <span class="card-tag">JWT</span>
-          <span class="card-tag">PostgreSQL</span>
+    </div>
+  </section>
+
+  <section id="idiomas">
+    <div class="section-inner">
+      <div class="section-label">Idiomas</div>
+      <h2>Idiomas</h2>
+      <div class="idiomas-grid">
+        <div class="idioma-card">
+          <div class="idioma-header">
+            <span class="idioma-flag">🇧🇷</span>
+            <h3>Português</h3>
+          </div>
+          <span class="idioma-nivel">Nativo</span>
+          <p>Fluente em leitura, escrita e conversação.</p>
         </div>
-        <a class="card-link" href="https://github.com/danielcdoria/financeAPI" target="_blank">Ver no GitHub →</a>
+        <div class="idioma-card">
+          <div class="idioma-header">
+            <span class="idioma-flag">🇺🇸</span>
+            <h3>Inglês</h3>
+          </div>
+          <span class="idioma-nivel">Intermediário avançado</span>
+          <p>Lê documentação, escreve e se comunica em contextos técnicos.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="contato">
-    <div class="section-label">CONTATO</div>
-    <h2>Vamos construir algo juntos?</h2>
-    <div class="contato-box">
-      <p>Estou aberto a oportunidades, colaborações e novos desafios. Me envie uma mensagem!</p>
+    <div class="section-inner contato-inner">
+      <h2>Vamos construir algo juntos?</h2>
       <div class="contato-links">
         <a class="contato-link" href="mailto:danielcarvalhodoria@gmail.com">
-          <span>✉</span> danielcarvalhodoria@gmail.com
+          <span class="contato-icon">✉</span>
+          <div>
+            <span class="contato-type">E-mail</span>
+            <span class="contato-val">danielcarvalhodoria@gmail.com</span>
+          </div>
         </a>
         <a class="contato-link" href="https://github.com/danielcdoria" target="_blank">
-          <span>⌥</span> github.com/danielcdoria
+          <span class="contato-icon">⌥</span>
+          <div>
+            <span class="contato-type">GitHub</span>
+            <span class="contato-val">github.com/danielcdoria</span>
+          </div>
         </a>
         <a class="contato-link" href="https://www.linkedin.com/in/daniel-doria-520917297/" target="_blank">
-          <span>in</span> linkedin.com/in/danielcdoria
+          <span class="contato-icon">in</span>
+          <div>
+            <span class="contato-type">LinkedIn</span>
+            <span class="contato-val">linkedin.com/in/danielcdoria</span>
+          </div>
         </a>
       </div>
     </div>
   </section>
 
   <footer>
-    <p>Feito por Daniel Doria · 2026</p>
+    <span>Daniel Doria — 2026</span>
+    <span>Rio de Janeiro, Brasil</span>
   </footer>
 
   <script src="script.js"></script>
