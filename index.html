@@ -1,235 +1,252 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Daniel Doria — Desenvolvedor Java Backend</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Doria — Automação com IA e Desenvolvimento Java</title>
+  <meta name="description" content="Daniel Doria, desenvolvedor de automação com IA (n8n, Claude API, RAG) e Java/Spring Boot no Rio de Janeiro. Portfólio de projetos.">
+  <meta name="theme-color" content="#0c0e12">
+  <meta property="og:title" content="Daniel Doria — Automação com IA e Java">
+  <meta property="og:description" content="Automações com n8n e Claude, APIs em Java e Spring Boot. Rio de Janeiro, Brasil.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/daniel.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0e12'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%235eead4'%3ED%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="glow" aria-hidden="true"></div>
 
-  <nav>
-    <a href="#top" class="logo">Daniel.</a>
-    <ul>
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#contato">Contato</a></li>
-    </ul>
-    <a href="#contato" class="btn-nav">Fale comigo</a>
-    <button class="menu-toggle" aria-label="Menu">&#9776;</button>
-  </nav>
-
-  <section id="top" class="hero">
-    <div class="hero-photo-wrap">
-      <img class="hero-photo" src="foto.png" alt="Retrato de Daniel Doria em preto e branco" />
-    </div>
-    <div class="hero-text">
-      <span class="hero-label">Portfólio — 2026</span>
-      <h1>Daniel<br>Doria</h1>
-      <p class="hero-sub">Desenvolvedor Java Backend · 17 anos · Rio de Janeiro</p>
-      <div class="hero-btns">
-        <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
-        <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo" aria-label="Daniel Doria">daniel<span>.</span>doria</a>
+      <nav class="nav-links" id="nav-links" aria-label="Principal">
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
+        <a href="#experiencia" data-i18n="nav.exp">Experiência</a>
+        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#skills" data-i18n="nav.skills">Habilidades</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <section id="sobre">
-    <div class="section-inner">
-      <div class="section-label">Sobre Mim</div>
-      <h2>Sobre</h2>
-      <div class="sobre-grid">
-        <p class="sobre-text">Sou um desenvolvedor apaixonado por tecnologia, morando no Rio de Janeiro. Construo sistemas robustos com Java, Spring Boot e PostgreSQL. Disponível para freelance e estágio.</p>
-        <div class="stats-grid">
-          <div class="stat-card">
-            <span class="stat-num">17</span>
-            <span class="stat-label">anos</span>
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.status">Aberto a estágio, jovem aprendiz ou vaga júnior</span></p>
+          <h1>Daniel Doria</h1>
+          <p class="hero-role" data-i18n="hero.role">Automação com IA &amp; desenvolvimento Java</p>
+          <p class="lead" data-i18n="hero.lead">Construo automações com n8n e Claude que fazem trabalho de verdade, e APIs em Java e Spring Boot. Cuido do que torna um sistema confiável: dados tipados, tratamento de erros e testes dos casos difíceis.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projetos" data-i18n="hero.cta1">Ver projetos</a>
+            <a class="btn btn-ghost" href="#contato" data-i18n="hero.cta2">Entrar em contato</a>
           </div>
-          <div class="stat-card">
-            <span class="stat-num">RJ</span>
-            <span class="stat-label">Rio de Janeiro</span>
+          <p class="hero-meta"><span data-i18n="hero.loc">Rio de Janeiro, Brasil</span> · <span data-i18n="hero.mode">presencial, híbrido ou remoto</span></p>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/daniel.jpg" alt="Retrato de Daniel Doria" width="900" height="900" data-i18n-alt="hero.alt">
+        </figure>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <div class="wrap">
+        <p class="label" data-i18n="about.label">01 — Sobre</p>
+        <h2 data-i18n="about.title">Automação que sobrevive ao mundo real</h2>
+        <div class="about-grid">
+          <div class="prose">
+            <p data-i18n="about.p1">Desenvolvo automações com IA usando n8n e Claude, com foco no que as deixa confiáveis: contratos de dados tipados, retentativas, alertas de erro e testes contra prompt injection.</p>
+            <p data-i18n="about.p2">Também tenho meu próprio estúdio, a Made by Doria, onde automatizei grande parte do ciclo de vendas e de entrega de sites para pousadas. Programo em Java (Spring Boot, PostgreSQL, JWT) e JavaScript, com APIs REST publicadas no GitHub.</p>
+            <p data-i18n="about.p3">Português nativo e inglês. Início de Engenharia de Software no Ibmec previsto para fevereiro de 2027.</p>
           </div>
-          <div class="stat-card">
-            <span class="stat-num">Java</span>
-            <span class="stat-label">backend</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-num">+10</span>
-            <span class="stat-label">projetos</span>
-          </div>
+          <ul class="stats" aria-label="Números">
+            <li><strong>30/30</strong><span data-i18n="stats.rag">casos de teste do Guest Support RAG</span></li>
+            <li><strong>600+</strong><span data-i18n="stats.inns">pousadas alcançadas pela automação de prospecção</span></li>
+            <li><strong>30+</strong><span data-i18n="stats.demos">sites de demonstração entregues</span></li>
+            <li><strong>17</strong><span data-i18n="stats.repos">repositórios públicos no GitHub</span></li>
+          </ul>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="habilidades">
-    <div class="section-inner">
-      <div class="section-label">Habilidades</div>
-      <h2>Habilidades</h2>
-      <div class="skills-wrapper">
-        <div class="skills-group">
-          <h3 class="skills-group-title">Domínio Sólido</h3>
-          <div class="skills-list">
-            <span class="skill-tag solid">Java</span>
-            <span class="skill-tag solid">Spring Boot</span>
-            <span class="skill-tag solid">PostgreSQL</span>
-            <span class="skill-tag solid">JWT</span>
-            <span class="skill-tag solid">Spring Security</span>
-            <span class="skill-tag solid">JUnit 5</span>
-            <span class="skill-tag solid">Mockito</span>
-          </div>
-        </div>
-        <div class="skills-group">
-          <h3 class="skills-group-title">Conhecimento Geral</h3>
-          <div class="skills-list">
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">Node.js</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">React</span>
-            <span class="skill-tag">HTML</span>
-            <span class="skill-tag">CSS</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projetos">
-    <div class="section-inner">
-      <div class="section-label">Projetos em Destaque</div>
-      <h2>Projetos</h2>
-      <div class="projetos-list">
-        <article class="projeto-card">
-          <span class="projeto-num">01</span>
-          <div class="projeto-body">
-            <h3>Bookshelf</h3>
-            <p>API RESTful para gerenciamento de livros com autenticação JWT, autorização por perfil e deploy na Railway.</p>
-            <div class="card-tags">
-              <span class="card-tag">Java</span>
-              <span class="card-tag">Spring Security</span>
-              <span class="card-tag">JWT</span>
-              <span class="card-tag">Railway</span>
+    <!-- EXPERIÊNCIA -->
+    <section id="experiencia" class="section">
+      <div class="wrap">
+        <p class="label" data-i18n="exp.label">02 — Experiência</p>
+        <h2 data-i18n="exp.title">Onde apliquei isso</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <div class="when mono" data-i18n="exp.1.when">set. 2026 — atual</div>
+            <div class="what">
+              <h3><span data-i18n="exp.1.role">Fundador</span> · Made by Doria</h3>
+              <p class="sub" data-i18n="exp.1.sub">Estúdio de sites e automações para pousadas e pequenos negócios · Remoto</p>
+              <ul>
+                <li data-i18n="exp.1.b1">Automação de prospecção que encontra clientes no perfil ideal (sem site, boas avaliações) e envia uma abordagem personalizada: mais de 600 pousadas em 4 estados.</li>
+                <li data-i18n="exp.1.b2">Automação que, quando o cliente pede uma demonstração, pesquisa o negócio, reúne fotos e informações e monta um site de demonstração personalizado.</li>
+                <li data-i18n="exp.1.b3">Mais de 30 sites de demonstração entregues a clientes qualificados e CRM próprio para acompanhar as etapas de venda.</li>
+              </ul>
             </div>
-            <a class="card-link" href="https://github.com/danielcdoria/Bookshelf" target="_blank">Ver no GitHub →</a>
-          </div>
-        </article>
-        <article class="projeto-card">
-          <span class="projeto-num">02</span>
-          <div class="projeto-body">
-            <h3>Event Scheduling System</h3>
-            <p>API para agendamento de eventos com autenticação JWT, relacionamento ManyToMany e testes unitários com Mockito.</p>
-            <div class="card-tags">
-              <span class="card-tag">Java</span>
-              <span class="card-tag">Spring Boot</span>
-              <span class="card-tag">JUnit 5</span>
-              <span class="card-tag">Mockito</span>
+          </li>
+          <li class="reveal">
+            <div class="when mono" data-i18n="exp.2.when">jan. — mai. 2025</div>
+            <div class="what">
+              <h3><span data-i18n="exp.2.role">Jovem Aprendiz em Automação</span> · Usabit</h3>
+              <p class="sub" data-i18n="exp.2.sub">n8n e ChatGPT · Rio de Janeiro, híbrido</p>
+              <ul>
+                <li data-i18n="exp.2.b1">Criei e mantive fluxos no n8n para processos internos, usando ChatGPT.</li>
+                <li data-i18n="exp.2.b2">Trabalhei com pedidos reais da empresa, transformando etapas manuais e repetitivas em automações confiáveis.</li>
+              </ul>
             </div>
-            <a class="card-link" href="https://github.com/danielcdoria/EventSchedulingSystem" target="_blank">Ver no GitHub →</a>
-          </div>
-        </article>
-        <article class="projeto-card">
-          <span class="projeto-num">03</span>
-          <div class="projeto-body">
-            <h3>Finance API</h3>
-            <p>API RESTful para finanças pessoais com autenticação JWT e autorização por perfil.</p>
-            <div class="card-tags">
-              <span class="card-tag">Java</span>
-              <span class="card-tag">Spring Security</span>
-              <span class="card-tag">JWT</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="wrap">
+        <p class="label" data-i18n="proj.label">03 — Projetos</p>
+        <h2 data-i18n="proj.title">Projetos selecionados</h2>
+
+        <h3 class="group" data-i18n="proj.g1">Automação com IA</h3>
+        <div class="cards cards-2">
+          <article class="card reveal">
+            <p class="card-kicker mono" data-i18n="p.gk.kicker">n8n · Claude · HubSpot · Slack</p>
+            <h4>AI Lead Gatekeeper</h4>
+            <p data-i18n="p.gk.desc">Classifica cada novo lead como quente, morno ou frio com o Claude, avisa no Slack, cria ou atualiza o contato no HubSpot e envia e-mail de confirmação. Duas entradas (formulário e webhook com token), retentativas, alerta de erro e testes de prompt injection.</p>
+            <div class="card-links">
+              <a href="https://www.youtube.com/watch?v=nEmDo_03kqc" target="_blank" rel="noopener" data-i18n="p.demo">Demo em vídeo (2 min) ↗</a>
+              <a href="https://github.com/danielcdoria/ai-automation-portfolio" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a>
             </div>
-            <a class="card-link" href="https://github.com/danielcdoria/financeAPI" target="_blank">Ver no GitHub →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker mono" data-i18n="p.rag.kicker">n8n · Claude · Ollama · RAG</p>
+            <h4>Guest Support RAG</h4>
+            <p data-i18n="p.rag.desc">Responde hóspedes usando apenas o FAQ da pousada, cita a fonte e passa para um humano no Slack quando a resposta não existe. Perguntas em português funcionam sobre documentos em inglês. Avaliado com 30 casos, incluindo outros idiomas e prompt injection: 30/30.</p>
+            <div class="card-links">
+              <a href="https://youtu.be/JNQ2XkOzkts" target="_blank" rel="noopener" data-i18n="p.demo">Demo em vídeo (2 min) ↗</a>
+              <a href="https://github.com/danielcdoria/ai-automation-portfolio" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker mono" data-i18n="p.di.kicker">n8n · Claude · Slack · em andamento</p>
+            <h4>Document Intake</h4>
+            <p data-i18n="p.di.desc">Lê recibos com o Claude, confere os totais e pede aprovação humana no Slack antes de seguir. 20/20 nos testes até agora.</p>
+            <div class="card-links">
+              <a href="https://github.com/danielcdoria/ai-automation-portfolio" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker mono" data-i18n="p.mbd.kicker">Made by Doria · Sites e CRM</p>
+            <h4>Pousada Cravo &amp; Canela</h4>
+            <p data-i18n="p.mbd.desc">Site criado e publicado para uma pousada cliente em Ibitipoca, MG. O estúdio também mantém um sistema de orçamentos próprio, em TypeScript.</p>
+            <div class="card-links">
+              <a href="https://pousadacravocanela.com.br" target="_blank" rel="noopener" data-i18n="p.site">Ver o site ↗</a>
+              <a href="https://github.com/danielcdoria/orcamentos" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a>
+            </div>
+          </article>
+        </div>
 
-  <section id="mentalidade">
-    <div class="section-inner">
-      <div class="section-label">Minha Mentalidade</div>
-      <h2>Mentalidade</h2>
-      <div class="mentalidade-grid">
-        <div class="mentalidade-card">
-          <h3>Adaptabilidade</h3>
-          <p>Cada projeto é um contexto novo — e eu me adapto rápido.</p>
-        </div>
-        <div class="mentalidade-card">
-          <h3>Aprendizado contínuo</h3>
-          <p>Estudo todos os dias. Documentação, código aberto, prática.</p>
-        </div>
-        <div class="mentalidade-card">
-          <h3>Abertura a novas techs</h3>
-          <p>Java é minha base, não meu limite. Novo stack? Bora.</p>
-        </div>
-        <div class="mentalidade-card">
-          <h3>Mentalidade de crescimento</h3>
-          <p>Feedback é combustível. Erro é etapa do processo.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="idiomas">
-    <div class="section-inner">
-      <div class="section-label">Idiomas</div>
-      <h2>Idiomas</h2>
-      <div class="idiomas-grid">
-        <div class="idioma-card">
-          <div class="idioma-header">
-            <span class="idioma-flag">🇧🇷</span>
-            <h3>Português</h3>
-          </div>
-          <span class="idioma-nivel">Nativo</span>
-          <p>Fluente em leitura, escrita e conversação.</p>
-        </div>
-        <div class="idioma-card">
-          <div class="idioma-header">
-            <span class="idioma-flag">🇺🇸</span>
-            <h3>Inglês</h3>
-          </div>
-          <span class="idioma-nivel">Intermediário avançado</span>
-          <p>Lê documentação, escreve e se comunica em contextos técnicos.</p>
+        <h3 class="group" data-i18n="proj.g2">APIs em Java e Spring Boot</h3>
+        <div class="cards cards-3">
+          <article class="card reveal">
+            <p class="card-kicker mono">Java · Spring Boot · JWT</p>
+            <h4>Bookshelf</h4>
+            <p data-i18n="p.bk.desc">API REST para gerenciar uma coleção pessoal de livros, com autenticação JWT.</p>
+            <div class="card-links"><a href="https://github.com/danielcdoria/Bookshelf" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a></div>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker mono">Java · Spring Boot · Mockito</p>
+            <h4>Event Scheduling System</h4>
+            <p data-i18n="p.ev.desc">API de agendamento: usuários criam eventos, se inscrevem e filtram por local ou status.</p>
+            <div class="card-links"><a href="https://github.com/danielcdoria/EventSchedulingSystem" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a></div>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker mono">Java · Spring Boot · JWT</p>
+            <h4>Finance API</h4>
+            <p data-i18n="p.fin.desc">Finanças pessoais: cadastro, autenticação JWT e gestão segura das próprias receitas e despesas.</p>
+            <div class="card-links"><a href="https://github.com/danielcdoria/financeAPI" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a></div>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker mono">Java · PostgreSQL · Docker</p>
+            <h4>Task Manager API</h4>
+            <p data-i18n="p.tm.desc">Projetos e tarefas com fluxo de status (PENDING → IN_PROGRESS → DONE), regras de negócio e filtros.</p>
+            <div class="card-links"><a href="https://github.com/danielcdoria/taskManagerAPI" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a></div>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker mono">Java · Spring Boot · PostgreSQL</p>
+            <h4>Music System</h4>
+            <p data-i18n="p.ms.desc">Sistema de gerenciamento musical com CRUD completo.</p>
+            <div class="card-links"><a href="https://github.com/danielcdoria/musicSystem" target="_blank" rel="noopener" data-i18n="p.code">Código ↗</a></div>
+          </article>
+          <article class="card card-more reveal">
+            <p class="card-kicker mono">GitHub</p>
+            <h4 data-i18n="p.more.t">Veja todos os repositórios</h4>
+            <p data-i18n="p.more.desc">Há mais projetos em Java, Python e TypeScript no meu perfil.</p>
+            <div class="card-links"><a href="https://github.com/danielcdoria?tab=repositories" target="_blank" rel="noopener">github.com/danielcdoria ↗</a></div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contato">
-    <div class="section-inner contato-inner">
-      <h2>Vamos construir algo juntos?</h2>
-      <div class="contato-links">
-        <a class="contato-link" href="mailto:danielcarvalhodoria@gmail.com">
-          <span class="contato-icon">✉</span>
-          <div>
-            <span class="contato-type">E-mail</span>
-            <span class="contato-val">danielcarvalhodoria@gmail.com</span>
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <p class="label" data-i18n="skills.label">04 — Habilidades</p>
+        <h2 data-i18n="skills.title">Ferramentas do dia a dia</h2>
+        <div class="skills">
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g1">Automação e IA</h3>
+            <ul class="chips"><li>n8n</li><li>Claude API</li><li>RAG</li><li>Ollama</li><li>Prompt engineering</li><li>HubSpot</li><li>Slack</li></ul>
           </div>
-        </a>
-        <a class="contato-link" href="https://github.com/danielcdoria" target="_blank">
-          <span class="contato-icon">⌥</span>
-          <div>
-            <span class="contato-type">GitHub</span>
-            <span class="contato-val">github.com/danielcdoria</span>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g2">Back-end</h3>
+            <ul class="chips"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>PostgreSQL</li><li>Docker</li><li>JUnit 5</li><li>Mockito</li></ul>
           </div>
-        </a>
-        <a class="contato-link" href="https://www.linkedin.com/in/daniel-doria-520917297/" target="_blank">
-          <span class="contato-icon">in</span>
-          <div>
-            <span class="contato-type">LinkedIn</span>
-            <span class="contato-val">linkedin.com/in/danielcdoria</span>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g3">Outras</h3>
+            <ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>HTML &amp; CSS</li><li>Git &amp; GitHub</li></ul>
           </div>
-        </a>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g4">Idiomas</h3>
+            <ul class="chips"><li data-i18n="skills.pt">Português (nativo)</li><li data-i18n="skills.en">Inglês</li></ul>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>
-    <span>Daniel Doria — 2026</span>
-    <span>Rio de Janeiro, Brasil</span>
+    <!-- CONTATO -->
+    <section id="contato" class="section contact">
+      <div class="wrap">
+        <p class="label" data-i18n="contact.label">05 — Contato</p>
+        <h2 data-i18n="contact.title">Vamos conversar?</h2>
+        <p class="lead" data-i18n="contact.lead">Estou aberto a estágio, jovem aprendiz ou vaga júnior em tecnologia, remoto ou no Rio de Janeiro.</p>
+        <div class="contact-links">
+          <a class="contact-card" href="mailto:danielcarvalhodoria@gmail.com"><span class="mono" data-i18n="contact.email">E-mail</span><strong>danielcarvalhodoria@gmail.com</strong></a>
+          <a class="contact-card" href="https://www.linkedin.com/in/daniel-doria-520917297/" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><strong>daniel-doria-520917297</strong></a>
+          <a class="contact-card" href="https://github.com/danielcdoria" target="_blank" rel="noopener"><span class="mono">GitHub</span><strong>danielcdoria</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Daniel Doria</span>
+      <span data-i18n="footer.loc">Rio de Janeiro, Brasil</span>
+    </div>
   </footer>
 
   <script src="script.js"></script>
